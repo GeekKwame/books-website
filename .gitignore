@@ -1,0 +1,34 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+*.log
+.pnpm-debug.log*
+
+# Vite
+client/Book Website/node_modules/
+client/Book Website/dist/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.Python
+.env
+.env.*
+.venv/
+venv/
+ENV/
+
+# Django
+*.sqlite3
+*/db.sqlite3
+media/
+staticfiles/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
