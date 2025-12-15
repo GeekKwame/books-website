@@ -132,8 +132,3 @@ git push -u origin main
 
 If you already added files to a remote repo, ensure the branch is named `main` (or change accordingly).
 
----
-
-## License
-
-MIT (or your preferred license).
